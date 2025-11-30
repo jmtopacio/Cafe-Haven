@@ -1,0 +1,6 @@
+PHPMailer/
+TCPDF/
+vendor/
+*.zip
+*.sql
+*.log
